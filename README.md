@@ -24,32 +24,32 @@ This project uses several DAX formulas to calculate key metrics, perform time in
 
 
 ### Date Table
-Calender = CALENDAR(MIN('ECOMMERCE (2)'[ORDER_DATE]), MAX('ECOMMERCE (2)'[ORDER_DATE]))
+Calender = CALENDAR(MIN('ECOMMERCE (2)'[ORDER_DATE]), MAX('ECOMMERCE (2)'[ORDER_DATE])).
 Creates a calendar table used for all time-based calculations like YTD and YoY measures.
 
 
 ### DAX Formulas Used
 
-YtD_Profit = TOTALYTD(SUM('ECOMMERCE (2)'[PROFIT_PER_ORDER]), Calender[Date])
-Previous_YTD_Profit = CALCULATE([YtD_Profit], DATESYTD(SAMEPERIODLASTYEAR(Calender[Date])))
+YtD_Profit = TOTALYTD(SUM('ECOMMERCE (2)'[PROFIT_PER_ORDER]), Calender[Date]).
+Previous_YTD_Profit = CALCULATE([YtD_Profit], DATESYTD(SAMEPERIODLASTYEAR(Calender[Date]))).
 Calculates cumulative profit for the current year and the same period in the previous year.
 
-YoY_Profit_Margin = ([YTD_Profit_Margin] - [PYTD_Profit_Margin]) / [PYTD_Profit_Margin]
+YoY_Profit_Margin = ([YTD_Profit_Margin] - [PYTD_Profit_Margin]) / [PYTD_Profit_Margin].
 Shows the year-over-year profit margin growth.
 
 Profit_Icon = 
 VAR positive_icon = UNICHAR(9650)
 VAR negative_icon = UNICHAR(9660)
-RETURN IF([Profit_Growth] > 0, positive_icon, negative_icon)
+RETURN IF([Profit_Growth] > 0, positive_icon, negative_icon).
 Displays an up or down arrow based on profit growth.
 
-Icon_Colour_Sales = IF([YOY_Sales_growth] > 0, "Green", "Red")
+Icon_Colour_Sales = IF([YOY_Sales_growth] > 0, "Green", "Red").
 Sets the color indicator for sales based on growth.
 
-Profit_Margin = SUM('ECOMMERCE (2)'[PROFIT_PER_ORDER]) / SUM('ECOMMERCE (2)'[SALES_PER_ORDER])
+Profit_Margin = SUM('ECOMMERCE (2)'[PROFIT_PER_ORDER]) / SUM('ECOMMERCE (2)'[SALES_PER_ORDER]).
 Calculates overall profit margin.
 
-Year_To_Date_Sales = TOTALYTD(SUM('ECOMMERCE (2)'[SALES_PER_ORDER]), Calender[Date])
+Year_To_Date_Sales = TOTALYTD(SUM('ECOMMERCE (2)'[SALES_PER_ORDER]), Calender[Date]).
 Calculates cumulative sales for the year.
 
 Related measures:
