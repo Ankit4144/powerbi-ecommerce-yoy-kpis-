@@ -75,7 +75,7 @@ Sales_Icon, Qty_Icon, Qty_Colour, Icon_Profit_Colour, Icon_P_Margin_Colour.
 ## Author
 - **Your Name**
 - Email: ap1112092@gmail.com
-- GitHub: [Your GitHub Profile](https://github.com/Ankit4144)
+- GitHub: [Ankit4144](https://github.com/Ankit4144)
 - LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
 
 ---
