@@ -29,8 +29,8 @@ Calender = CALENDAR(MIN('ECOMMERCE (2)'[ORDER_DATE]), MAX('ECOMMERCE (2)'[ORDER_
 Creates a calendar table used for all time-based calculations like YTD and YoY measures.
 
 
-**### DAX Formulas Used
-**
+### DAX Formulas Used
+
 YtD_Profit = TOTALYTD(SUM('ECOMMERCE (2)'[PROFIT_PER_ORDER]), Calender[Date])
 Previous_YTD_Profit = CALCULATE([YtD_Profit], DATESYTD(SAMEPERIODLASTYEAR(Calender[Date])))
 Calculates cumulative profit for the current year and the same period in the previous year.
