@@ -61,7 +61,7 @@ Sales_Icon, Qty_Icon, Qty_Colour, Icon_Profit_Colour, Icon_P_Margin_Colour.
 
 ## Dashboard Preview
 
-![Dashboard Screenshot](Dashboard_Screenshot.png)  
+![Dashboard Screenshot](Dashboard_Screenshot.PNG)  
 
 ---
 
