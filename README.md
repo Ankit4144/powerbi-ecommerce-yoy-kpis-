@@ -61,7 +61,7 @@ Sales_Icon, Qty_Icon, Qty_Colour, Icon_Profit_Colour, Icon_P_Margin_Colour.
 
 ## Dashboard Preview
 
-![Dashboard Screenshot](images/dashboard.png)  
+![Dashboard Screenshot](Dashboard_Screenshot.png)  
 
 ---
 
@@ -76,7 +76,7 @@ Sales_Icon, Qty_Icon, Qty_Colour, Icon_Profit_Colour, Icon_P_Margin_Colour.
 - **Your Name**
 - Email: ap1112092@gmail.com
 - GitHub: [Ankit4144](https://github.com/Ankit4144)
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
+- LinkedIn: [Ankit Prasad](https://www.linkedin.com/in/ankit-prasad-124314209/)
 
 ---
 
