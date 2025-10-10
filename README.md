@@ -24,7 +24,6 @@ This project uses several DAX formulas to calculate key metrics, perform time in
 
 
 ### Date Table
-```DAX
 Calender = CALENDAR(MIN('ECOMMERCE (2)'[ORDER_DATE]), MAX('ECOMMERCE (2)'[ORDER_DATE]))
 Creates a calendar table used for all time-based calculations like YTD and YoY measures.
 
